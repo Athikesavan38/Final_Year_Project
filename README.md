@@ -1,6 +1,10 @@
 # Final_Year_Project
-This project is an open-source software project developed to solve a practical problem while providing a reusable and accessible implementation for other developers and students. The repository includes structured source code, documentation, and a development workflow that makes it easier for others to understand, test, and extend the project.
+## 🧠 Brain Hemorrhage Detection Using Machine Learning for Early Diagnosis
 
-As a student developer, I am actively improving the project through regular development, debugging, feature enhancements, documentation, and experimentation with modern web technologies. The project also serves as a practical learning resource and demonstrates how real-world software can be designed, developed, and maintained using open-source tools and practices.
+Brain Hemorrhage Detection Using Machine Learning for Early Diagnosis is a machine learning-based medical image analysis project designed to assist in the preliminary identification of potential brain abnormalities from CT scan images. Brain hemorrhage is a serious medical condition that requires timely detection and appropriate medical attention.
 
-While the project is still growing, I am focused on building it into a more useful and maintainable open-source project by improving documentation, code quality, functionality, and community accessibility.
+The proposed system utilizes **EfficientNet-B0**, a deep learning model, to analyze uploaded brain CT scan images and classify them into three categories: **Relevant, Normal, and Irrelevant**. The system also integrates **Grad-CAM (Gradient-weighted Class Activation Mapping)** to generate visual heatmaps highlighting important regions that influence the model's prediction, improving interpretability.
+
+The application provides features such as CT image preprocessing, automated classification, prediction confidence visualization, patient record management, scan history, and PDF report generation. It aims to support healthcare professionals by providing an AI-assisted preliminary analysis tool that may help reduce manual workload and improve the efficiency of medical image assessment.
+
+**Note:** This system is developed for academic and research purposes and is not intended to replace professional medical diagnosis or clinical decision-making.
